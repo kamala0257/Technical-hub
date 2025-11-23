@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <style>
+    #bgc{
+      background: linear-gradient(-90deg, rgb(113, 189, 32) 0%, rgb(2, 135, 47) 100%);
+    }
+    #card1{
+      background-color: rgb(211, 243, 248);
+    }
+    #card1:hover{
+      background-color: rgb(22, 211, 135);
+      color:aliceblue;
+    }
+    #card2{
+      background-color: rgb(183, 234, 225);
+    }
+    #card2:hover{
+      background-color: rgb(3, 167, 137);
+      color:aliceblue;
+    }
+    #card3{
+      background-color:rgb(228, 225, 166);
+    }
+    #card3:hover{
+      background-color: rgb(229, 130, 37);
+      color:aliceblue;
+    }
+    #card4{
+      background-color: rgb(207, 207, 252);
+    }
+    #card4:hover{
+      background-color: rgb(12, 16, 210);
+      color:aliceblue;
+    }
+    .s{
+    width:60%;
+    height:40svh;
+    background-color:rgb(253, 250, 250);
+    border-radius: 20px;
+}
+  #box22{
+    position: relative;
+    bottom: 26svh;
+  }
+  #text{
+    color: black;
+    font-size: 20px;
+  }
+  #text:hover {
+        color: green;
+        font-size: 20px;
+    }
+   </style>
+</head>
+<body style="overflow-x:hidden;">
+<div class="container-fluid">
+  <div class="row">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="container-fluid" style="background-color:white;">
+        <a class="navbar-brand " href="#" ><img src="../images/thub.png" class="img-fluid" alt="..." style="height: 10svh;"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav">
+            <a class="nav-link"  href="maya.html" id="text" style="color: green;">&nbsp;&nbsp;&nbsp;&nbsp;Home</a>
+                  <a class="nav-link"  href="dashboard.html" id="text">&nbsp;&nbsp;&nbsp;&nbsp;Dashboard</a>
+                  <a class="nav-link"  href="contact.html" id="text">&nbsp;&nbsp;&nbsp;&nbsp;Contact</a>
+                </div></div>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+            <button class="btn btn-success me-md-4 pt-2 pb-2 p-3 fs-5" type="button">Login in <span style="font-size: 15px;"><i class="fa-solid fa-arrow-right"></i></span></button>
+        </div>
+      </div>
+  </nav>
+  </div>    
+  <div class="row bg-light p-3">
+    <div class="col-md-5" >
+      <div style="position: absolute;z-index: 1;">
+        <img src="../images/dots.png" alt="" class="img-fluid" style="margin-left: 17%;margin-top: 7%;" >
+      </div>
+      <div style="margin-left: 10%;z-index: 2;position: relative;margin-top: 10svh;">
+        <img src="../images/train.png" class="img-fluid"  alt="" >
+      </div>
+    </div>
+    <div class="col-md-1" style="position: relative;top:55svh;"> 
+      <div class="card" style="height: 140px;width: 350px;">
+      <div class="card-body">
+        <div class="card-title" style="font-size: 20px;color: black;">Since 2016</div>
+        <img src="../images/thub.png" class="img-fluid" alt="" style="height: 10svh;width: 40%;">&nbsp;&nbsp;
+        <span style="color: orange;">60+</span>Tech Coaches
+        </div>
+      </div>
+    </div>
+      <div class="col-md-6">
+        <img src="../images/trainee.png" alt="" class="img-fluid" >
+      </div>
+</div>  
+<div class="row " id="bgc" >
+  <div class="col-md-6" style="display: flex;padding: 1%;" >
+    <div style="color: aliceblue;font-size: 50px;margin-left: 10%;">
+      <img src="../images/green1.png" class="img-fluid" alt="">
+    </div>
+      <div style="font-size: 25px;color: aliceblue;display: flex;flex-direction: column;margin-left: 2%;">
+        <div>100+</div>
+        <div>Courses</div>
+    </div>
+    <div style="display: flex;margin-left: 30%;">
+      <div style="color: aliceblue;font-size: 50px;margin-top: 1svh;">
+        <img src="../images/green2.png" class="img-fluid" alt="">
+      </div>&nbsp;&nbsp;&nbsp;
+      <div style="font-size: 25px;color: aliceblue;display: flex;flex-direction: column;">
+        <div>100+</div>
+        <div>Courses</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-6" style="display: flex;padding: 1%;">
+    <div style="color: aliceblue;font-size: 50px;margin-left: 10%;">
+      <img src="../images/green3.png" class="img-fluid" alt="">    
+    </div>
+      <div style="font-size: 25px;color: aliceblue;display: flex;flex-direction: column;margin-left: 2%;">
+        <div>100+</div>
+        <div>Courses</div>
+    </div>
+    <div style="display: flex;margin-left: 30%;">
+      <div style="color: aliceblue;font-size: 50px;">
+        <img src="../images/green4.png" class="img-fluid" alt="">
+      </div>&nbsp;&nbsp;&nbsp;
+      <div style="font-size: 25px;color: aliceblue;display: flex;flex-direction: column;">
+        <div>100+</div>
+        <div>Courses</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="row " style="height: 30svh;">
+  <p class="text-center" style="color: rgb(20, 19, 19);font-size: 50px;margin-top: 10svh;"><b>Top Categories</b></p>
+  <p class="text-center">      <img src="../images/line.jpg" class="img-fluid" alt="" width="10%">
+  </p>
+</div>
+<div class="row">
+  <div class="col-md-1 ms-4"></div>
+  <div class="col-md-3" >
+    <div class="card mt-2">
+      <div class="card-body" style="display: flex;" id="card1">
+        <div style="margin-left: 2%;"> <img src="../images/engine.png" class="img-fluid" alt="" style="height: 8svh;width: 55%;"></div>
+        <div style="margin-top: 2svh;font-size: 17px;">Communication</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-3">
+    <div class="card mt-2">
+      <div class="card-body" style="display: flex;" id="card2">
+        <div style="margin-left: 2%;"> <img src="../images/engine.png" class="img-fluid" alt="" style="height: 8svh;width: 55%;"></div>
+        <div style="margin-top: 2svh;font-size: 17px;">Coding</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-3 ">
+    <div class="card mt-2" >
+      <div class="card-body" style="display: flex;" id="card4">
+        <div style="margin-left: 2%;"> <img src="../images/engine.png" class="img-fluid" alt="" style="height: 8svh;width: 55%;"></div>
+        <div style="margin-top: 2svh;font-size: 17px;"> Apt logic</div>
+      </div>
+    </div>
+  </div>
+</div> 
+<div class="row " >
+  <div class="col-md-1 ms-4"></div>
+    <div class="col-md-3" >
+      <div class="card mt-2">
+        <div class="card-body" style="display: flex;" id="card3">
+          <div style="margin-left: 2%;"> <img src="../images/engine.png" class="img-fluid" alt="" style="height: 8svh;width: 55%;"></div>
+          <div style="margin-top: 2svh;font-size: 17px;"> Coding</div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 ">
+      <div class="card mt-2" >
+        <div class="card-body" style="display: flex;" id="card4">
+          <div style="margin-left: 2%;"> <img src="../images/engine.png" class="img-fluid" alt="" style="height: 8svh;width: 55%;"></div>
+          <div style="margin-top: 2svh;font-size: 17px;"> Profile Building</div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card mt-2" >
+        <div class="card-body" style="display: flex;" id="card1">
+          <div style="margin-left: 2%;"> <img src="../images/engine.png" class="img-fluid" alt="" style="height: 8svh;width: 55%;"></div>
+          <div style="margin-top: 2svh;font-size: 17px;"> Placements</div>
+        </div>
+      </div>
+    </div>
+</div>    
+<div class="row "  >
+  <div class="col-md-1 ms-4"></div>
+    <div class="col-md-3  " >
+      <div class="card mt-2" >
+        <div class="card-body" style="display: flex;" id="card1">
+          <div style="margin-left: 2%;"> <img src="../images/engine.png" class="img-fluid" alt="" style="height: 8svh;width: 55%;"></div>
+          <div style="margin-top: 2svh;font-size: 17px;"> Certificastion</div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 ">
+      <div class="card mt-2" >
+        <div class="card-body" style="display: flex;" id="card2">
+          <div style="margin-left: 2%;"> <img src="../images/engine.png" class="img-fluid" alt="" style="height: 8svh;width: 55%;"></div>
+          <div style="margin-top: 2svh;font-size: 17px;"> Internships</div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 ">
+      <div class="card mt-2" >
+        <div class="card-body" style="display: flex;" id="card3">
+          <div style="margin-left: 2%;"> <img src="../images/engine.png" class="img-fluid" alt="" style="height: 8svh;width: 55%;"></div>
+          <div style="margin-top: 2svh;font-size: 17px;"> Project Space</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="row  ">
+  <div  style="height: 5svh;">
+    <div class="card" style="width: 15%;position: relative;top: 20svh;margin-left: 30%;">
+      <div class="card-body">
+      <img src="../images/drive.png" class="img-fluid" alt="..." height="10svh">
+        <p class="card-text">
+          <h1 style="height: 1svh;width: 80%;background-color:whitesmoke;border-radius: 10%;border: hidden;"></h1>
+          <h1 style="height: 1svh;width: 40%;background-color:whitesmoke;border-radius: 10%;border: hidden;"></h1>
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-5" style="margin-top: 20svh;margin-left: 6%;padding: 6%;">
+    <img src="../images/traineegirl.png" class="img-fluid" alt="">
+  </div>
+  <div class="col-md-5" style="margin-top: 20svh;margin-right: 10%;padding: 5%;">
+    <span>
+      <h5 style="color: grey;">ABOUT US</h5>
+      <h1 style="color: black;"><b>Learn & Grow with</b> </h1>
+      <h1 style="color: rgba(243, 243, 6, 0.694);"><b>Technical Hub</b></h1>
+      <img src="../images/line.jpg" class="img-fluid" alt="" width="20%"><br>
+       <h6 style="color: grey;">Unlock new horizons and enhance your expertise with Technical Hub.<br> Dive into a treasure trove of resources, tutorials, and courses specially<br> 
+        curated to help you learn and grow your skills. Whether you're a<br> beginner or a
+         seasoned professional, Technical Hub provides a unique<br> platform designed to help
+          you stay ahead in your field. Join our <br>community and start your journey to success today!
+        </h6>
+        <h6 style="color: grey;">
+          <span style="color: rgba(243, 243, 6, 0.694);font-size: 30px;"><i class="fa-solid fa-check"></i></span>&nbsp;&nbsp;
+          Industry Standard Training</h6>
+       <h6 style="color: grey;">
+        <span style="color: rgba(243, 243, 6, 0.694);font-size: 30px;"><i class="fa-solid fa-check"></i></span>&nbsp;&nbsp;
+        Global Certifications</h6>
+        <h6 style="color: grey;">
+          <span style="color: rgba(243, 243, 6, 0.694);font-size: 30px;"><i class="fa-solid fa-check"></i></span> &nbsp;&nbsp;
+          100% Placement Assisstance</h6>
+    </span>
+  </div>
+</div>
+<div class="row bg-light" style="height: 35svh;">
+  <p class="text-center" style="color: grey;font-size: 18px;margin-top: 10svh;">Popular Courses</p>
+  <p class="text-center" style="color: rgb(20, 19, 19);font-size: 45px;"><b>Pick  a course to Started</b></p>
+  <p class="text-center">      <img src="../images/line.jpg" class="img-fluid" alt="" width="10%">
+  </p>
+</div>
+<div class="row  bg-light p-5" >
+  <div class="col-md-3 p-5">
+    <div class="card ">
+      <img src="../images/trainee1.jpg" class="img-fluid" alt="..."  >
+      <div class="card-body">
+        <button type="button" class="btn btn-outline-success" disabled>Advanced</button>
+        <h5 class="card-title mt-2"><b>AWS development</b></h5>
+        <p class="card-text">
+          <span style="color: grey;"><i class="fa-solid fa-swatchbook"></i>&nbsp;&nbsp;13 module &nbsp;&nbsp;|&nbsp;&nbsp;
+           <span><i class="fa-regular fa-clock"></i></span>&nbsp;&nbsp;200+hours
+          </span>
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-3 p-5">
+    <div class="card" >
+      <img src="../images/trainee2.jpg" class="img-fluid" alt="...">
+      <div class="card-body">
+        <button type="button" class="btn btn-outline-success" disabled>Advanced</button>
+        <h5 class="card-title mt-2"><b>Generate Ai</b></h5>
+        <p class="card-text">
+          <span style="color: grey;"><i class="fa-solid fa-swatchbook"></i>&nbsp;&nbsp;18 module &nbsp;&nbsp;|&nbsp;&nbsp;
+            <span><i class="fa-regular fa-clock"></i></span>&nbsp;&nbsp;200+hours
+           </span>
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-3 p-5">
+    <div class="card" >
+      <img src="../images/trainee3.jpg" class="img-fluid" alt="...">
+      <div class="card-body">
+        <button type="button" class="btn btn-outline-success" disabled>Advanced</button>
+        <h5 class="card-title mt-2"><b>React Native</b></h5>
+        <p class="card-text">
+          <span style="color: grey;"><i class="fa-solid fa-swatchbook"></i>&nbsp;&nbsp;20 module &nbsp;&nbsp;|&nbsp;&nbsp;
+            <span><i class="fa-regular fa-clock"></i></span>&nbsp;&nbsp;200+hours
+           </span>
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-3 p-5">
+    <div class="card" >
+      <img src="../images/trainee4.jpg" class="img-fluid" alt="...">
+      <div class="card-body">
+        <button type="button" class="btn btn-outline-success" disabled>Google Flutter</button>
+        <h5 class="card-title mt-2"><b>AWS development</b></h5>
+        <p class="card-text">
+          <span style="color: grey;"><i class="fa-solid fa-swatchbook"></i>&nbsp;&nbsp;15 module &nbsp;&nbsp;|&nbsp;&nbsp;
+            <span><i class="fa-regular fa-clock"></i></span>&nbsp;&nbsp;200+hours
+           </span>
+        </p>
+      </div>
+    </div>
+  </div>  
+</div>
+  <div class="row bg-light">
+    <div class="col-md">
+      <div class="text-center">
+        <a href="#" class="btn btn-success">Browser to more Courses
+        <span style="color: aliceblue;font-size: 20px;"><i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+      </div>  
+    </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+  </div>
+  <div class="row" id="box22">
+    <center>
+    <div class="col-md-5 " style="background-color: rgb(251, 252, 253);">
+      <div style="display: flex;flex-direction: column;">
+        <div style="display: flex;font-size: 50px;margin-left: 15%;margin-top: 10svh;">
+          <div style="display: flex;flex-direction: column;color: green;">30k 
+            <div style="font-size: 20px;color: black;">Trainees</div>
+          </div>
+          <div style="display: flex;flex-direction: column;margin-left: 40%;color: yellow;">3k+
+            <div style="font-size: 20px;color: black;">certification</div>
+          </div>        
+        </div>
+        <div style="display: flex;font-size: 50px;margin-left: 15%;margin-top: 10svh;margin-bottom: 10svh;">
+          <div style="display: flex;flex-direction: column;color: yellow;">30k 
+            <div style="font-size: 20px;color: black;">Trainees</div>
+          </div>
+          <div style="display: flex;flex-direction: column;margin-left: 40%;color: green;">3k+
+            <div style="font-size: 20px;color: black;">certification</div>
+          </div>        
+        </div>
+      </div>
+    </div>
+
+  </center>  </div>
+    <div class="row">
+      <div class="col-md-5 ">
+        <div style="margin-left:100px;">
+          <p style="color:gray;font-size: 20px;"><br><br><br><br><b>Testimonials</b></p>
+          <b style="font-size:40px;">What our trainees<br> have to say</b><br><img src="../images/line.jpg" class="img-fluid" alt="" width="20%" height="3svh"><br><br><br>
+          <p style="font-size:20px;">Uncover how Technical Hub has transformed learning<br>experiences through the voices
+            of our students. Here<br> are firsthand accounts of skill development, career<br>advancements, and personal
+            growth.</p>
+          <p class="btn btn-success">View all<i class="fa-solid fa-arrow-right" style="margin-left: 10px;"></i></p>
+        </div>
+      </div>
+      <div class="col-md-3" style="margin-top:100px;background-color: white;border: solid rgb(220, 219, 219)  ; border-radius: 10px;margin-bottom: 10svh; ">
+        <img src="../images/girl2.jpg" style="width:70px;height:70px;border-radius: 100%;margin-left:30px;margin-top: 30px;"><br><br>
+          <p style="font-size:20px;">I can't say enough good things<br> about the Drive Ready program.<br> The practical sessions are<br>  incredibly valuable. Learning <br>through real-life scenarios<br> rather than just theory has<br> helped me understand and<br> retain information better.instructors are patient and  and knowledgeable, making the whole experience enjoyable and educational.
+  
+          </p>
+        <b style="font-size: 20px;color:lightslategray;">Sankar</b><br>
+        <p style="font-size:16px;color: gray;"> Traniee </p>
+      </div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <div class="col-md-3" style="margin-top:100px;background-color: white; border: solid rgb(220, 219, 219);border-radius: 10px;margin-bottom: 10svh;">
+        <img src="../images/girl2.jpg" style="width:70px;height:70px;border-radius: 100%;margin-left:30px;margin-top: 30px;"><br><br> 
+        <p style="font-size:20px;"> The Drive Ready program's<br>emphasis on practical training<br>is what sets it apart. Having the chance to apply what we learn<br>through real-life scenarios in a real-world context has been immensely helpful. I've seen aretain information better.The<br>instructors are patient and and knowledgeable, making the<br>whole experience enjoyable and<br>capable developer.</p>
+
+          <b style="font-size: 20px;color:lightslategray;">Rami Reddy</b>
+          <p style="font-size:16px;color: gray;">Traniee </p>
+
+      </div>
+      </div>
+      <div class="row ">
+        <div class="col-md-12 mt-5 ms-5">
+          <div class="card w-50 bg-success" style="margin-left: 20%; color: aliceblue;">
+            <div class="card-body ms-5" style="font-size: 25px;">
+              <div style="float: left;margin-left: 3%;" >Get in touch:<br>support@technicalhub.io
+              </div>
+              <div style="height: 10svh;width: 10%;float: left;margin-left: 3%;
+              border-radius: 100px;background-color: aliceblue;color: green;
+              padding: 15px;border:solid greenyellow 5px;">or</div>
+              <div style="float: right;" >Call Us Via:+<br> (91) 83 43 81 81 81</div>
+            </div>
+          </div>  
+        </div>
+      </div>
+  
+<div class="row bg-light">
+  <div class="col-md-1 ms-5 " style="margin-top: 26%;">
+     <img src="../images/reddot.png" class="img-fluid" alt="">
+  </div>
+  <div class="col-md-8 mt-5">
+    <p class="text-center" style="font-size: 40px;margin-top: 20%;">
+      <b>Get Your Quality Skills <span style="color: yellow;"> Certificate</span><br> Through Technical Hub</b><br>
+      <button type="button" class="btn btn-success btn-lg">Get Started now
+        <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </p><br><br><br><br>
+  </div>
+  <div class="col-md-2 mt-5">
+    <img src="../images/dots.png" class="img-fluid" alt="">
+  </div>
+</div>
+<div class="row">
+  <div class="col-md-5" style="margin-left: 10%;margin-top: 20svh;">
+    <p class="text-center">
+     <h5 style="color: grey;">Our Partners<br></h5>
+    <h1 style="color: black;" ><b>Working with the best</b></h1>
+    <img src="../images/line.jpg" class="img-fluid" alt="" width="20%"><br><br>
+    <h6 style="color: grey;"> At Technical Hub, we believe in the power of<br> collaboration to drive innovation and success. Our<br> partners play a crucial role in shaping the future of<br> technology and education. By working with top<br> companies like Pega, CompTIA, Mile2 and Automation <br>Anywhere, we create a dynamic ecosystem that<br> nurtures talent, fosters cutting-edge research, and<br> delivers unparalleled learning experiences.</h6>
+    </p>
+  </div>
+  <div class="col-md-5" style="margin-top: 20svh;">
+    <div class="card-group">
+      <div class="card">
+       <div> <img src="../images/pega.png" class="card-img-top" alt="..." style="height: 16svh;width:90%;margin-left: 1%;margin-top: 1svh;"></div>
+        <div class="card-body">
+          <p style="height: 0.1svh;width: 100%;background-color: grey;"></p>
+         <p><img src="../images/intel.png" class="card-img-top" alt="..." style="height: 14svh;"></p>
+        </div>
+      </div>
+      <div class="card">
+        <div> <img src="../images/redhat.png" class="card-img-top" alt="..." style="height: 16svh; width:60%;margin-left: 19%;"></div>
+         <div class="card-body">
+           <p style="height: 0.1svh;width: 100%;background-color: grey;"></p>
+          <p><img src="../images/mile.png" class="card-img-top" alt="..." style="height: 14svh;"></p>
+         </div>
+       </div>
+       <div class="card">
+        <div> <img src="../images/comp.png" class="card-img-top" alt="..." style="height: 16svh;"></div>
+         <div class="card-body">
+           <p style="height: 0.1svh;width: 100%;background-color: grey;"></p>
+          <p><img src="../images/celonis.png" class="card-img-top" alt="..." style="height: 14svh;"></p>
+         </div>
+       </div>
+       <div class="card">
+        <div> <img src="../images/autom.png" class="card-img-top" alt="..." style="height: 16svh;"></div>
+         <div class="card-body">
+           <p style="height: 0.1svh;width: 100%;background-color: grey;"></p>
+          <p><img src="../images/trainpart.png" class="card-img-top" alt="..." style="height: 14svh;"></p>
+         </div>
+       </div>
+    </div>
+  </div>
+</div>
+<div class="row bg-light p-5" >
+  <div class="col-md-1"></div>
+  <div class="col-md-2 ">
+    <img src="../images/thub.png" class="img-fluid" alt="" height="25svh" width="40%"><br><br><br>
+    <b>Call:<span style="color: gray;">&nbsp;+91 83 43 81 81 81</span><br><br>
+      Email:<span style="color: gray;">&nbsp;support@technicalhub.io</span></b>
+  </div>
+  <div class="col-md-1"></div>
+  <div class="col-md-2 ">
+    <b style="font-size: 20px;"> Online Platform</b><br><br><br>
+    <b style="color: gray;">About</b><br>
+    <b style="color: gray;">Courses</b>
+  </div>
+  <div class="col-md-2 ">
+    <b style="font-size: 20px;">Links</b><br><br><br>
+    <b style="color: gray;">Contact Us</b>
+  </div>
+  <div class="col-md-1"></div>
+  <div class="col-md-2 ">
+    <b style="font-size: 20px;">Contact us</b><br><br><br>
+    <span style="color: blue;font-size: 20px;"><i class="fa-brands fa-linkedin-in"></i></span>&nbsp;&nbsp;&nbsp;&nbsp;
+    <span style="color: red;font-size: 20px;"><i class="fa-brands fa-youtube"></i></span>&nbsp;&nbsp;&nbsp;&nbsp;
+    <span style="color: blue;font-size: 20px;"><i class="fa-brands fa-facebook"></i></span>&nbsp;&nbsp;&nbsp;&nbsp;
+    <span style="color: pink;font-size: 20px;"><i class="fa-brands fa-instagram"></i></span>&nbsp;&nbsp;&nbsp;&nbsp;
+  </div>
+</div>
+<div class="row " style="background-color: rgb(230, 230, 230);">
+  <div class="col-md text-primary-emphasis bg-dark-subtle mt-5">
+    <p class="text-center " ><b>Copyright 2024<span style="color: greenyellow;"> Technical Hub</span>. All Rights Reserved</b></p><br><br>
+  </div>
+</div>
+</div>
+</body>
+</html>
